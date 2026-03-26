@@ -1,0 +1,13 @@
+{
+  "itemGroup.brunosmod": "Example Mod Tab",
+  "block.brunosmod.example_block": "Example Block",
+  "item.brunosmod.example_item": "Example Item",
+
+  "brunosmod.configuration.title": "Bruno's Mod Configs",
+  "brunosmod.configuration.section.brunosmod.common.toml": "Bruno's Mod Configs",
+  "brunosmod.configuration.section.brunosmod.common.toml.title": "Bruno's Mod Configs",
+  "brunosmod.configuration.items": "Item List",
+  "brunosmod.configuration.logDirtBlock": "Log Dirt Block",
+  "brunosmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "brunosmod.configuration.magicNumber": "Magic Number"
+}
